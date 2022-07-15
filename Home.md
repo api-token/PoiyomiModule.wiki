@@ -1,0 +1,1 @@
+This idea of this module is to increase control over emissions. This wiki will go over how the shader works and how to use it.
