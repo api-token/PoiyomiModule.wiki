@@ -1,5 +1,4 @@
 ## User Selection
-
 User selects emission color.
 
 ## Gradient
