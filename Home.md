@@ -1,1 +1,3 @@
- 
+ This idea of this module is to increase control over emissions. This wiki will go over how the shader works and how to use it.
+***
+To give a basic overview, the module has an emission map which controls the strength of the emission. Then there is a color source and an intensity source. The intensity source controls the intensity of the emission and the color source controls the color of the emission. The specific wiki pages will go into more detail.
